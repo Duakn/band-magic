@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+*.p12
+*.jks
+*.keystore
+*.pem
+.env
+local.properties
+signing-password.txt
+*.apk
+*.elf
+*.o
