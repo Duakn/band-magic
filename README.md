@@ -31,3 +31,11 @@ Two offline magic tricks: a card trick and a number guessing trick.
 Исходники, ресурсы, тесты и сценарии сборки находятся в репозитории. Смотри исходные README и build-скрипты. Для проверки файлов Releases используй SHA256SUMS.txt.
 
 Платформенные bindings: [m0tral/MiWatchNativeApps](https://github.com/m0tral/MiWatchNativeApps) (MIT, уведомление об авторских правах сохранено в исходном каталоге). Другие сторонние лицензии сохранены там, где они применяются. Названия Xiaomi, TikTok, Telegram, Groq и Mac используются только для описания совместимости.
+
+## Изменения / What’s new
+
+Первый релиз: карточный фокус с 21 картой, угадывание числа 1–31, офлайн-режим и вибрация завершения.
+
+Initial release: 21-card trick, number guessing from 1 to 31, offline operation and completion vibration.
+
+[CHANGELOG](CHANGELOG.md)
